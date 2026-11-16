@@ -1323,6 +1323,14 @@ DESCRIPTION:Sortie de Muramasa: Revenant Blades sur Switch, Switch 2 (détecté 
 END:VEVENT
 
 BEGIN:VEVENT
+UID:RomancingSaGa3DestiniesUnited@2027-02-04
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270204
+SUMMARY:🎮 Romancing SaGa 3: Destinies United
+DESCRIPTION:Sortie de Romancing SaGa 3: Destinies United sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:TombRaiderLegacyofAtlantisPlateformeSwitch2Datedesortie12fvrier2027@2027-02-12
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270212
