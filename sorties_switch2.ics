@@ -1131,6 +1131,14 @@ DESCRIPTION:Sortie de Hela: of Mice & Magic sur Switch 2 (détecté automatiquem
 END:VEVENT
 
 BEGIN:VEVENT
+UID:PlinkoPlonkoPlunko@2026-12-01
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261201
+SUMMARY:🎮 Plinko Plonko Plunko
+DESCRIPTION:Sortie de Plinko Plonko Plunko sur Switch (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:DRAGONQUESTMONSTERSLeRoyaumedeBoisfletri@2026-12-03
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261203
@@ -1227,6 +1235,14 @@ DESCRIPTION:Sortie de Professeur Layton et le Nouveau Monde à vapeur sur Switch
 END:VEVENT
 
 BEGIN:VEVENT
+UID:RavenswatchNintendoSwitch2Edition@2026-12-10
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261210
+SUMMARY:🎮 Ravenswatch – Nintendo Switch 2 Edition
+DESCRIPTION:Sortie de Ravenswatch – Nintendo Switch 2 Edition sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:SquirrelWithAGun@2026-12-31
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
@@ -1315,6 +1331,14 @@ DESCRIPTION:Sortie de Witchbrook sur Switch, Switch 2 (détecté automatiquement
 END:VEVENT
 
 BEGIN:VEVENT
+UID:Tropico7@2027-01-28
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270128
+SUMMARY:🎮 Tropico 7
+DESCRIPTION:Sortie de Tropico 7 sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:MuramasaRevenantBlades@2027-02-04
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270204
@@ -1328,6 +1352,14 @@ DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270204
 SUMMARY:🎮 Romancing SaGa 3: Destinies United
 DESCRIPTION:Sortie de Romancing SaGa 3: Destinies United sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:TombRaiderLegacyofAtlantisPlateformeSwitch2Datedesortie10fvrier2027@2027-02-10
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270210
+SUMMARY:🎮 Tomb Raider: Legacy of Atlantis Plateforme : Switch 2 Date de sortie : 10 février 2027
+DESCRIPTION:Sortie de Tomb Raider: Legacy of Atlantis Plateforme : Switch 2 Date de sortie : 10 février 2027 sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1360,6 +1392,14 @@ DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎮 Hyrule Warriors: L’Ère du Fléau – Édition Ultime
 DESCRIPTION:Sortie de Hyrule Warriors: L’Ère du Fléau – Édition Ultime sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:YsVIIILacrimosaofDANA@2027-02-25
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎮 Ys VIII: Lacrimosa of DANA
+DESCRIPTION:Sortie de Ys VIII: Lacrimosa of DANA sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1400,6 +1440,14 @@ DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎮 007 First Light
 DESCRIPTION:Sortie de 007 First Light sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:FinalFantasyVIIREVELATION@2027-04-07
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270407
+SUMMARY:🎮 Final Fantasy VII REVELATION
+DESCRIPTION:Sortie de Final Fantasy VII REVELATION sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
