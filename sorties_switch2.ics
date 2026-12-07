@@ -1203,11 +1203,27 @@ DESCRIPTION:Sortie de Monster Hunter Wilds sur Switch 2 (détecté automatiqueme
 END:VEVENT
 
 BEGIN:VEVENT
+UID:PaliaNintendoSwitch2Edition@2026-12-08
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261208
+SUMMARY:🎮 Palia – Nintendo Switch 2 Edition
+DESCRIPTION:Sortie de Palia – Nintendo Switch 2 Edition sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:RidersRepublic@2026-12-09
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261209
 SUMMARY:🎮 Riders Republic
 DESCRIPTION:Sortie de Riders Republic sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ProfesseurLaytonetleNouveauMondevapeur@2026-12-09
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261209
+SUMMARY:🎮 Professeur Layton et le Nouveau Monde à vapeur
+DESCRIPTION:Sortie de Professeur Layton et le Nouveau Monde à vapeur sur Switch, Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1240,6 +1256,14 @@ DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261210
 SUMMARY:🎮 Ravenswatch – Nintendo Switch 2 Edition
 DESCRIPTION:Sortie de Ravenswatch – Nintendo Switch 2 Edition sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:STARDUSTWishofWitch@2026-12-14
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261214
+SUMMARY:🎮 STARDUST: Wish of Witch
+DESCRIPTION:Sortie de STARDUST: Wish of Witch sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1371,6 +1395,14 @@ DESCRIPTION:Sortie de Tomb Raider: Legacy of Atlantis Plateforme : Switch 2 Date
 END:VEVENT
 
 BEGIN:VEVENT
+UID:TombRaiderLegacyofAtlantis@2027-02-12
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270212
+SUMMARY:🎮 Tomb Raider: Legacy of Atlantis
+DESCRIPTION:Sortie de Tomb Raider: Legacy of Atlantis sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:RomancingSaGa3DestiniesUnited@2027-02-16
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270216
@@ -1403,6 +1435,14 @@ DESCRIPTION:Sortie de Ys VIII: Lacrimosa of DANA sur Switch 2 (détecté automat
 END:VEVENT
 
 BEGIN:VEVENT
+UID:AtelierKariaLeRoyaumedelaNuitetleGuidedesSouvenirs@2027-02-25
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎮 Atelier Karia : Le Royaume de la Nuit et le Guide des Souvenirs
+DESCRIPTION:Sortie de Atelier Karia : Le Royaume de la Nuit et le Guide des Souvenirs sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:EternalAnimaPlateformeSwitch2Datedesortie4mars2027@2027-03-04
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270304
@@ -1427,6 +1467,30 @@ DESCRIPTION:Sortie de Wo Long 2: Wings of Ember sur Switch 2 (détecté automati
 END:VEVENT
 
 BEGIN:VEVENT
+UID:JoyCon2ditionKirbyBatterieremplaableSwitch24mars20278999Niv2174pts@2027-03-04
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎮 Joy-Con 2 édition Kirby – Batterie remplaçable (Switch 2) 4 mars 2027 89,99 € Niv. 2 · 174 pts
+DESCRIPTION:Sortie de Joy-Con 2 édition Kirby – Batterie remplaçable (Switch 2) 4 mars 2027 89,99 € Niv. 2 · 174 pts sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:KirbyandtheWorldBeyond@2027-03-04
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎮 Kirby and the World Beyond
+DESCRIPTION:Sortie de Kirby and the World Beyond sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:Trine6TogetherinTime@2027-03-04
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎮 Trine 6: Together in Time
+DESCRIPTION:Sortie de Trine 6: Together in Time sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:PetalRunner@2027-03-08
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270308
@@ -1443,6 +1507,14 @@ DESCRIPTION:Sortie de 007 First Light sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
+UID:TheApothecaryDiariesTheFalseImperialBrother@2027-03-18
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎮 The Apothecary Diaries: The False Imperial Brother
+DESCRIPTION:Sortie de The Apothecary Diaries: The False Imperial Brother sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:FinalFantasyVIIREVELATION@2027-04-07
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270407
@@ -1456,6 +1528,14 @@ DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270408
 SUMMARY:🎮 Final Fantasy VII REVELATION
 DESCRIPTION:Sortie de Final Fantasy VII REVELATION sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:KitariaFables2@2027-04-22
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270422
+SUMMARY:🎮 Kitaria Fables 2
+DESCRIPTION:Sortie de Kitaria Fables 2 sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
