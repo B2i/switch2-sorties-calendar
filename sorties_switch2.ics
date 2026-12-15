@@ -1267,6 +1267,14 @@ DESCRIPTION:Sortie de STARDUST: Wish of Witch sur Switch 2 (détecté automatiqu
 END:VEVENT
 
 BEGIN:VEVENT
+UID:ThePrecinct@2026-12-17
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261217
+SUMMARY:🎮 The Precinct
+DESCRIPTION:Sortie de The Precinct sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:SquirrelWithAGun@2026-12-31
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
@@ -1499,6 +1507,14 @@ DESCRIPTION:Sortie de Petal Runner sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
+UID:NickelodeonCozyAdventures@2027-03-12
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270312
+SUMMARY:🎮 Nickelodeon Cozy Adventures
+DESCRIPTION:Sortie de Nickelodeon Cozy Adventures sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:007FirstLight@2027-03-18
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270318
@@ -1512,6 +1528,38 @@ DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎮 The Apothecary Diaries: The False Imperial Brother
 DESCRIPTION:Sortie de The Apothecary Diaries: The False Imperial Brother sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:TheDuskbloodsEditionCollectorSwitch218mars2027Nivmax422pts@2027-03-18
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎮 The Duskbloods Edition Collector (Switch 2) 18 mars 2027 Niv. max · 422 pts
+DESCRIPTION:Sortie de The Duskbloods Edition Collector (Switch 2) 18 mars 2027 Niv. max · 422 pts sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ConsoleNintendoSwitch2TheDuskbloodsEditionlimiteSwitch218mars202748999Niv2111pts@2027-03-18
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎮 Console Nintendo Switch 2 The Duskbloods – Edition limitée (Switch 2) 18 mars 2027 489,99 € Niv. 2 · 111 pts
+DESCRIPTION:Sortie de Console Nintendo Switch 2 The Duskbloods – Edition limitée (Switch 2) 18 mars 2027 489,99 € Niv. 2 · 111 pts sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:TheDuskbloods@2027-03-18
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎮 The Duskbloods
+DESCRIPTION:Sortie de The Duskbloods sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:SpyroARealmBeyond@2027-04-02
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270402
+SUMMARY:🎮 Spyro: A Realm Beyond
+DESCRIPTION:Sortie de Spyro: A Realm Beyond sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1536,6 +1584,22 @@ DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270422
 SUMMARY:🎮 Kitaria Fables 2
 DESCRIPTION:Sortie de Kitaria Fables 2 sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:Injustice3@2027-04-27
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270427
+SUMMARY:🎮 Injustice 3
+DESCRIPTION:Sortie de Injustice 3 sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:LordsoftheFallenII@2027-04-29
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎮 Lords of the Fallen II
+DESCRIPTION:Sortie de Lords of the Fallen II sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
