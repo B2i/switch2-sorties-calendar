@@ -1427,6 +1427,22 @@ DESCRIPTION:Sortie de Yu-Gi-Oh! Tag Force GX Plateformes : Switch Switch 2 Date 
 END:VEVENT
 
 BEGIN:VEVENT
+UID:YuGiOhTagForceGX@2027-02-16
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270216
+SUMMARY:🎮 Yu-Gi-Oh! Tag Force GX
+DESCRIPTION:Sortie de Yu-Gi-Oh! Tag Force GX sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:MonsterJamMania@2027-02-18
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270218
+SUMMARY:🎮 Monster Jam Mania
+DESCRIPTION:Sortie de Monster Jam Mania sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:HyruleWarriorsLreduFlauditionUltime@2027-02-25
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270225
@@ -1499,6 +1515,14 @@ DESCRIPTION:Sortie de Trine 6: Together in Time sur Switch, Switch 2 (détecté 
 END:VEVENT
 
 BEGIN:VEVENT
+UID:KirbyandtheWorldBeyondSwitch24mars20275999Niv144pts@2027-03-04
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎮 Kirby and the World Beyond (Switch 2) 4 mars 2027 59,99 € Niv. 1 · 44 pts
+DESCRIPTION:Sortie de Kirby and the World Beyond (Switch 2) 4 mars 2027 59,99 € Niv. 1 · 44 pts sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:PetalRunner@2027-03-08
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270308
@@ -1552,6 +1576,14 @@ DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎮 The Duskbloods
 DESCRIPTION:Sortie de The Duskbloods sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:TheDuskbloodsEditionCollectorSwitch218mars2027Nivmax598pts@2027-03-18
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎮 The Duskbloods Edition Collector (Switch 2) 18 mars 2027 Niv. max · 598 pts
+DESCRIPTION:Sortie de The Duskbloods Edition Collector (Switch 2) 18 mars 2027 Niv. max · 598 pts sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
