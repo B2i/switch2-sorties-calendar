@@ -1531,11 +1531,27 @@ DESCRIPTION:Sortie de Petal Runner sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
+UID:BoblpongeBataillepourBikiniBottomRehydrated@2027-03-09
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270309
+SUMMARY:🎮 Bob l’Éponge: Bataille pour Bikini Bottom – Rehydrated
+DESCRIPTION:Sortie de Bob l’Éponge: Bataille pour Bikini Bottom – Rehydrated sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:NickelodeonCozyAdventures@2027-03-12
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270312
 SUMMARY:🎮 Nickelodeon Cozy Adventures
 DESCRIPTION:Sortie de Nickelodeon Cozy Adventures sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:FigurineLinkTheLegendOfZeldaTearsofTheKingdomHasbro17mars2027Niv160pts@2027-03-17
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270317
+SUMMARY:🎮 Figurine Link – The Legend Of Zelda Tears of The Kingdom – Hasbro 17 mars 2027 Niv. 1 · 60 pts
+DESCRIPTION:Sortie de Figurine Link – The Legend Of Zelda Tears of The Kingdom – Hasbro 17 mars 2027 Niv. 1 · 60 pts sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
@@ -1587,6 +1603,14 @@ DESCRIPTION:Sortie de The Duskbloods Edition Collector (Switch 2) 18 mars 2027 N
 END:VEVENT
 
 BEGIN:VEVENT
+UID:TheDuskbloodsEditionCollectorSwitch218mars2027Nivmax678pts@2027-03-18
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎮 The Duskbloods Edition Collector (Switch 2) 18 mars 2027 Niv. max · 678 pts
+DESCRIPTION:Sortie de The Duskbloods Edition Collector (Switch 2) 18 mars 2027 Niv. max · 678 pts sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:SpyroARealmBeyond@2027-04-02
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270402
@@ -1619,6 +1643,14 @@ DESCRIPTION:Sortie de Kitaria Fables 2 sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 BEGIN:VEVENT
+UID:MegaManDualOverride@2027-04-23
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270423
+SUMMARY:🎮 Mega Man: Dual Override
+DESCRIPTION:Sortie de Mega Man: Dual Override sur Switch, Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
 UID:Injustice3@2027-04-27
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270427
@@ -1640,6 +1672,14 @@ DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270520
 SUMMARY:🎮 Persona 4 Revival
 DESCRIPTION:Sortie de Persona 4 Revival sur Switch 2 (détecté automatiquement)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:BoblpongeTheCosmicShake@2027-06-29
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270629
+SUMMARY:🎮 Bob l’Éponge: The Cosmic Shake
+DESCRIPTION:Sortie de Bob l’Éponge: The Cosmic Shake sur Switch 2 (détecté automatiquement)
 END:VEVENT
 
 END:VCALENDAR
